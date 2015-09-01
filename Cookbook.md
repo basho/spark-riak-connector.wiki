@@ -25,5 +25,5 @@ If your Spark application is going to be written in Java, add the following depe
 ```
 ## Examples
 
-[[Loading data from Riak into Spark|Loading-from-Riak]]
-[[Saving data into Riak from Spark|Saving-into-Riak]]
+* [[Loading data from Riak into Spark|Loading-from-Riak]]
+* [[Saving data into Riak from Spark|Saving-into-Riak]]
