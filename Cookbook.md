@@ -8,7 +8,7 @@ If your spark project uses maven, include the following dependency to enable Spa
     <dependency>
         <groupId>com.basho</groupId>
         <artifactId>spark-riak-connector</artifactId>
-        <version>0.8.0</version>
+        <version>1.0.0</version>
     </dependency>
     ...
 </dependencies>
@@ -20,7 +20,7 @@ If your Spark application is going to be written in Java, add the following depe
 <dependency>
     <groupId>com.basho</groupId>
     <artifactId>spark-riak-connector-java</artifactId>
-    <version>0.8.0</version>
+    <version>1.0.0</version>
 </dependency>
 ```
 ## Examples
