@@ -1,3 +1,4 @@
+#Working with Spark Dataframes and Riak TS
 To enable DF functionality first steps are 
 
 ```scala
