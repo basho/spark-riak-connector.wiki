@@ -1,0 +1,20 @@
+#Quick Start (for Developers)
+- how to install spark
+    - mac os
+        - `brew install apache-spark`
+    - linux
+        - what about basho spark docker image?
+- how to install riak
+    - riak kv OSS
+    - riak ts OSS
+    - mac os
+    - linux
+        - what about a basho riak docker image (doesn't exist today)?
+- how to write data
+    - rdd's
+    - dataframes
+- how to read data
+    - rdd's
+        - riak ts aggregations
+    - dataframes
+        - schema discovery
