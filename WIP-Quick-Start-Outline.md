@@ -19,3 +19,6 @@
         - riak ts aggregations
     - dataframes
         - schema discovery
+- additional
+    - working with dates
+    - working with partitions
